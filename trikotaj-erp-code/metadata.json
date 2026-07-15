@@ -1,0 +1,6 @@
+{
+  "name": "Trikotaj ERP",
+  "description": "Trikotaj ishlab chiqarish jarayonlarini boshqarish va ma'lumotlarni Google Sheets bilan sinxronizatsiya qilish tizimi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
